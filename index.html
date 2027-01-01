@@ -39,7 +39,7 @@
     <h1>عبق</h1>
     <p class="lead">وكيل سطح المكتب الصوتي. نزّل، ثبّت من الشاشة، والصق مفتاح Gemini داخل البرنامج.</p>
     <div class="card">
-      <a class="btn" id="downloadBtn" href="Abaq-13.0.zip">تنزيل عبق</a>
+      <a class="btn" id="downloadBtn" href="https://github.com/mohmmadalsoph/abaq/releases/download/v13.0.0/Abaq-13.0.zip">تنزيل عبق</a>
       <ol>
         <li>نزّل الملف وفك الضغط.</li>
         <li>اضغط <b>Abaq-Setup.exe</b>.</li>
@@ -54,13 +54,5 @@
       </p>
     </div>
   </main>
-  <script>
-    const btn = document.getElementById("downloadBtn");
-    if (location.hostname.endsWith("github.io")) {
-      const owner = location.hostname.split(".")[0];
-      const repo = location.pathname.split("/").filter(Boolean)[0] || "abaq";
-      btn.href = "https://github.com/" + owner + "/" + repo + "/releases/latest/download/Abaq-13.0.zip";
-    }
-  </script>
 </body>
 </html>
