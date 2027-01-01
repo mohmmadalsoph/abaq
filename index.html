@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عبق — التنزيل الرسمي</title>
+  <style>
+    :root { --bg:#090612; --p:#a855f7; --t:#f5f0ff; --m:#c4b5fd; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; color:var(--t);
+      font-family:"Segoe UI", Tahoma, sans-serif;
+      background:
+        radial-gradient(80% 60% at 20% 0%, rgba(139,92,246,.28), transparent 55%),
+        radial-gradient(70% 50% at 90% 100%, rgba(217,70,239,.18), transparent 50%),
+        var(--bg);
+    }
+    main { max-width:860px; margin:0 auto; padding:48px 22px 72px; }
+    img.logo { width:min(320px,78vw); height:auto; display:block; margin:0 auto 10px; filter:drop-shadow(0 0 18px rgba(168,85,247,.55)); }
+    h1 { text-align:center; font-size:42px; margin:0 0 8px; }
+    p.lead { text-align:center; color:var(--m); line-height:1.8; }
+    .card {
+      margin-top:28px; padding:22px; border-radius:22px;
+      background:rgba(24,15,44,.88); border:1px solid rgba(168,85,247,.28);
+      display:flex; flex-direction:column; gap:14px;
+    }
+    ol { line-height:2; padding-right:22px; margin:0; }
+    a.btn {
+      display:block; width:100%; text-align:center; padding:14px 22px; border-radius:14px;
+      background:linear-gradient(135deg,#7c3aed,#a855f7,#d946ef); color:#fff;
+      text-decoration:none; font-weight:700;
+    }
+    .note { color:#ddd6fe; font-size:14px; line-height:1.8; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="abaq_logo.png" alt="عبق">
+    <h1>عبق</h1>
+    <p class="lead">وكيل سطح المكتب الصوتي. نزّل، ثبّت من الشاشة، والصق مفتاح Gemini داخل البرنامج.</p>
+    <div class="card">
+      <a class="btn" id="downloadBtn" href="Abaq-13.0.zip">تنزيل عبق</a>
+      <ol>
+        <li>نزّل الملف وفك الضغط.</li>
+        <li>اضغط <b>Abaq-Setup.exe</b>.</li>
+        <li>من شاشة الترحيب اضغط تثبيت.</li>
+        <li>افتح عبق من سطح المكتب والصق مفتاح Gemini.</li>
+      </ol>
+      <p class="note">
+        هذه النسخة للتشغيل فقط، والكود المصدري غير منشور.
+        لا يوجد أي مفتاح API داخل الملف.
+        إذا ظهر تنبيه SmartScreen فهو لأن البرنامج غير موقّع بشهادة تجارية، وليس لأنه فيروس.
+        نزّل فقط من هذه الصفحة الرسمية.
+      </p>
+    </div>
+  </main>
+  <script>
+    const btn = document.getElementById("downloadBtn");
+    if (location.hostname.endsWith("github.io")) {
+      const owner = location.hostname.split(".")[0];
+      const repo = location.pathname.split("/").filter(Boolean)[0] || "abaq";
+      btn.href = "https://github.com/" + owner + "/" + repo + "/releases/latest/download/Abaq-13.0.zip";
+    }
+  </script>
+</body>
+</html>
